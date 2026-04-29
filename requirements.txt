@@ -1,0 +1,11 @@
+streamlit>=1.28.0
+jieba>=0.42.1
+rank-bm25>=0.2.2
+numpy>=1.24.0
+requests>=2.31.0
+tqdm>=4.66.0
+tencentcloud-sdk-python-hunyuan>=3.0.0
+PyMuPDF>=1.23.0
+opencc-python-reimplemented>=0.1.7
+pdfplumber>=0.10.0
+Pillow>=10.0.0
